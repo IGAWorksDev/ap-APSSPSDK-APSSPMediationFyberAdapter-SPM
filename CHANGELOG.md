@@ -10,21 +10,15 @@
 ## 최소 요구사항
 
 | 항목 | 요구 버전 |
-|---|---|
-| **APSSPSDK (코어)** | `3.4.0` 이상 |
-| **iOS Deployment Target** | **`13.0` 이상** |
-| Swift Tools | `5.9` 이상 |
+|---
 
-**설치**
+## 8050200.0.2
 
-```swift
-.package(url: "https://github.com/IGAWorksDev/ap-APSSPSDK-APSSPMediationFyberAdapter-SPM.git",
-         exact: "8050200.0.0")
-```
+DTExchangeSDK `8.5.2` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
 
-> `Other Linker Flags` 에 **`-ObjC`** 추가 필수. 미설정 시 어댑터가 런타임에 인식되지 않습니다.
-
----
+2026-12-07
 
 ## 8050200.0.0
 
@@ -34,6 +28,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-11-24
 
+## 8050100.0.2
+
+DTExchangeSDK `8.5.1` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 8050100.0.0
 
 DTExchangeSDK `8.5.1` 대응
@@ -42,6 +44,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-11-24
 
+## 8050000.0.2
+
+DTExchangeSDK `8.5.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 8050000.0.0
 
 DTExchangeSDK `8.5.0` 대응
@@ -49,6 +59,14 @@ DTExchangeSDK `8.5.0` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-10-15
+
+## 8041000.0.2
+
+DTExchangeSDK `8.4.10` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 8041000.0.1
 
@@ -66,6 +84,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-05
 
+## 8040900.0.2
+
+DTExchangeSDK `8.4.9` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 8040900.0.1
 
 DTExchangeSDK `8.4.9` 대응
@@ -81,6 +107,14 @@ DTExchangeSDK `8.4.9` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-07-28
+
+## 8040800.0.2
+
+DTExchangeSDK `8.4.8` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 8040800.0.1
 
@@ -98,6 +132,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-06-28
 
+## 8040700.0.2
+
+DTExchangeSDK `8.4.7` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 8040700.0.1
 
 DTExchangeSDK `8.4.7` 대응
@@ -113,6 +155,14 @@ DTExchangeSDK `8.4.7` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-05-07
+
+## 8040600.0.2
+
+DTExchangeSDK `8.4.6` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 8040600.0.1
 
@@ -130,6 +180,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-03-29
 
+## 8040500.0.2
+
+DTExchangeSDK `8.4.5` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 8040500.0.1
 
 DTExchangeSDK `8.4.5` 대응
@@ -145,6 +203,14 @@ DTExchangeSDK `8.4.5` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-02-17
+
+## 8040400.0.2
+
+DTExchangeSDK `8.4.4` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 8040400.0.1
 
@@ -162,6 +228,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-02-17
 
+## 8040300.0.2
+
+DTExchangeSDK `8.4.3` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 8040300.0.1
 
 DTExchangeSDK `8.4.3` 대응
@@ -177,6 +251,14 @@ DTExchangeSDK `8.4.3` 대응
 APSSPSDK `3.4.0` 이상
 
 2025-12-30
+
+## 8040200.0.2
+
+DTExchangeSDK `8.4.2` 대응 · SPM 개별 배포 시작
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 8040200.0.1
 
