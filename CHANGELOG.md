@@ -37,7 +37,7 @@
 
 DTExchangeSDK `8.5.2` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -54,7 +54,7 @@ APSSPSDK `3.4.0` 이상
 
 DTExchangeSDK `8.5.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -71,7 +71,7 @@ APSSPSDK `3.4.0` 이상
 
 DTExchangeSDK `8.5.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -88,7 +88,7 @@ APSSPSDK `3.4.0` 이상
 
 DTExchangeSDK `8.4.10` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -113,7 +113,7 @@ APSSPSDK `3.4.0` 이상
 
 DTExchangeSDK `8.4.9` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -138,7 +138,7 @@ APSSPSDK `3.4.0` 이상
 
 DTExchangeSDK `8.4.8` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -163,7 +163,7 @@ APSSPSDK `3.4.0` 이상
 
 DTExchangeSDK `8.4.7` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -188,7 +188,7 @@ APSSPSDK `3.4.0` 이상
 
 DTExchangeSDK `8.4.6` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -213,7 +213,7 @@ APSSPSDK `3.4.0` 이상
 
 DTExchangeSDK `8.4.5` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -238,7 +238,7 @@ APSSPSDK `3.4.0` 이상
 
 DTExchangeSDK `8.4.4` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -263,7 +263,7 @@ APSSPSDK `3.4.0` 이상
 
 DTExchangeSDK `8.4.3` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -288,7 +288,7 @@ APSSPSDK `3.4.0` 이상
 
 DTExchangeSDK `8.4.2` 대응 · SPM 개별 배포 시작
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
